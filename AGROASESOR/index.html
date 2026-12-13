@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroAsesor | Ingeniería Agronómica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+   
+<header>
+  
+<div class="logo">
+    <div class="logo-simbolo">
+        <svg viewBox="0 0 100 100" width="65" height="65">
+            <defs>
+                <linearGradient id="verdeLogo" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#a8e063"/>
+                    <stop offset="100%" stop-color="#16803b"/>
+                </linearGradient>
+            </defs>
+
+            <!-- Inicial V -->
+            <path d="M12 25 L35 78 L55 25"
+                  fill="none" stroke="#ffffff"
+                  stroke-width="8" stroke-linecap="round"
+                  stroke-linejoin="round"/>
+
+            <!-- Inicial G -->
+            <path d="M83 35 A27 27 0 1 0 82 70 L82 55 L65 55"
+                  fill="none" stroke="#ffffff"
+                  stroke-width="8" stroke-linecap="round"
+                  stroke-linejoin="round"/>
+
+            <!-- Tallo y hojas -->
+            <path d="M48 72 Q52 48 68 30"
+                  fill="none" stroke="url(#verdeLogo)"
+                  stroke-width="4" stroke-linecap="round"/>
+
+            <path d="M58 49 Q38 27 33 46 Q43 58 58 49"
+                  fill="#a8e063"/>
+
+            <path d="M65 38 Q66 15 84 20 Q84 36 65 38"
+                  fill="#45b649"/>
+        </svg>
+    </div>
+
+    <div class="logo-texto">
+        <strong>Ingenieros Agrónomos</strong>
+        <span>ASESORÍA AGRÍCOLA</span>
+    </div>
+</div>
+
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="perfil-menu" onclick="abrirResena()">
+        <img
+            src="imagenes/ingeniero.jpg"
+            alt="Valerio Gallegos Guzmán"
+        >
+        <h3>Ingeniero Agronomo</h3>
+        <p>Valerio Gallegos Guzmán</p>
+    </div>
+</header>
+
+<section class="inicio" id="inicio">
+    <div class="contenido">
+        <h1>Bienvenidos a AgroAsesor</h1>
+        <h2>Cultivamos el futuro del campo</h2>
+        <p>
+            Asesoría agronómica profesional para mejorar
+            la producción agrícola y cuidar nuestros cultivos.
+        </p>
+        <a href="#servicios" class="boton">Conoce nuestros servicios</a>
+    </div>
+</section>
+
+
+<div id="ventanaResena" class="ventana-resena">
+    <div class="contenido-resena">
+
+        <button class="cerrar-resena" onclick="cerrarResena()">×</button>
+
+        <h2>Leocadio Valerio Gallegos Guzmán</h2>
+        <h3>Ingeniero  Agronomo</h3>
+
+        <h3>Presentación profesional</h3>
+
+        <p>
+            Ingeniero en Agronomía de la Universidad Nacional de San Antonio
+            Abad del Cusco, con experiencia en investigación agrícola,
+            producción agropecuaria y actividades de campo.
+        </p>
+
+        <p>
+            Cuenta con conocimientos relacionados con el manejo de cultivos,
+            evaluación de condiciones agrícolas, control de plagas,
+            biodiversidad y actividades orientadas al mejoramiento de la
+            producción. Su experiencia en el trabajo de campo le permite
+            comprender las necesidades de los agricultores y las diferentes
+            situaciones que se presentan durante el desarrollo de los cultivos.
+        </p>
+
+        <p>
+            También posee experiencia en actividades vinculadas con la
+            producción acuícola y pecuaria, así como en trabajos relacionados
+            con el mejoramiento y aprovechamiento del agua para riego.
+        </p>
+
+        <h3>Áreas de conocimiento</h3>
+
+        <ul>
+            <li>Producción y manejo de cultivos agrícolas.</li>
+            <li>Preparación y acondicionamiento de terrenos.</li>
+            <li>Fertilización y nutrición de los cultivos.</li>
+            <li>Identificación y control de plagas agrícolas.</li>
+            <li>Reconocimiento y orientación sobre enfermedades de plantas.</li>
+            <li>Conservación de la biodiversidad agrícola.</li>
+            <li>Producción agropecuaria, acuícola y pecuaria.</li>
+            <li>Manejo y aprovechamiento del agua para riego.</li>
+            <li>Actividades de investigación y trabajo de campo.</li>
+        </ul>
+
+        <h3>Servicios de asesoramiento</h3>
+
+        <p>
+            En AgroAsesor buscamos brindar orientación técnica a agricultores,
+            productores y personas interesadas en mejorar sus actividades
+            agrícolas y agropecuarias.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Asesoramiento en cultivos:</strong>
+                orientación sobre el cuidado, desarrollo y manejo de las plantas.
+            </li>
+            <li>
+                <strong>Fertilización:</strong>
+                recomendaciones generales para mejorar la nutrición de los cultivos.
+            </li>
+            <li>
+                <strong>Control de plagas:</strong>
+                identificación de problemas y orientación sobre alternativas de manejo.
+            </li>
+            <li>
+                <strong>Enfermedades agrícolas:</strong>
+                orientación para reconocer síntomas y prevenir daños en los cultivos.
+            </li>
+            <li>
+                <strong>Preparación de terrenos:</strong>
+                recomendaciones para acondicionar el suelo antes de la siembra.
+            </li>
+            <li>
+                <strong>Sistemas de riego:</strong>
+                orientación para aprovechar adecuadamente el agua en la producción.
+            </li>
+            <li>
+                <strong>Producción agropecuaria:</strong>
+                orientación general sobre actividades agrícolas y pecuarias.
+            </li>
+        </ul>
+
+        <h3>Nuestro compromiso</h3>
+
+        <p>
+            Brindar una atención responsable, cercana y orientada a las
+            necesidades de cada productor, ofreciendo información,
+            recomendaciones y alternativas que contribuyan al desarrollo
+            de sus actividades agrícolas.
+        </p>
+
+        <p>
+            <strong>AgroAsesor: conocimiento, orientación y compromiso
+            con el desarrollo del campo.</strong>
+        </p>
+
+        <button onclick="cerrarResena()">Cerrar</button>
+
+    </div>
+</div>
+
+
+        <button onclick="cerrarResena()">Cerrar</button>
+    </div>
+</div>
+
+<section class="servicios" id="servicios">
+    <h2>Nuestros servicios</h2>
+
+    <p class="descripcion-servicios">
+        Brindamos orientación técnica y asesoramiento para ayudar
+        a los agricultores y productores a mejorar sus actividades
+        agrícolas y agropecuarias.
+    </p>
+
+    <div class="contenedor-servicios">
+
+        <div class="tarjeta">
+           <img
+               src="https://images.openai.com/static-rsc-4/rg-Vx7Xb643Hws_fzciZdBpf_dt1JM4PiPaX6sRr6rfvSSSiHIw7PDMLTIs3QR2-Wko_xeT9YpJPjS-rcoVrseAPUscQGxxauETixdw5RHc5PYT_MNlon1zuvKdQ5xKk2Y9DI9WPTeJ7Wx_nUGn-XlQ_KgWEUdkbsR1RJQTe25g?purpose=inline"
+               alt="Manejo de cultivos"
+            >
+            <h3>Manejo y cuidado de cultivos</h3>
+            <p>
+                Orientación sobre el desarrollo de los cultivos,
+                cuidado de las plantas, fertilización y prácticas
+                para favorecer una mejor producción agrícola.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <img
+                src="https://images.openai.com/static-rsc-4/CeaPPLu-Rdui2zLkHdm36GubYW8VxMcVfkODRyC1RczzgwXOFm16q3UrZWo483tkUBfZNBMrLUa3JTMlxwIFpshP8RnHThWHvOXfbfriJeRex9Bv7LfRKQe_fCwo66ptrx_K2Coi5olnrqareZJONsXQ9bKnWlr8ZezY-dEslws?purpose=inline"
+                alt="Control de plagas"
+
+            >
+            <h3>Control y prevención de plagas</h3>
+            <p>
+                Orientación para identificar plagas agrícolas,
+                prevenir daños en los cultivos y conocer alternativas
+                para su manejo, incluyendo problemas relacionados
+                con la mosca de la fruta.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            
+            <img
+                src="https://images.openai.com/static-rsc-4/0NIkpuaq2BD6u39OrQuNh8bncgmDiq4YFUcH4t95DoTETor1GdunG1iKVgZGFalKtIoUwrplR-cDBAAdJ_prC0cW93s23riIqPC6dKcv7XWhqnG4-XQD_noXp8f0ZtYOmrkbolM7gyZULhPFyIe7P25apSreYZlAG9RNn318Haw?purpose=inline"
+                alt="Agua para riego"
+
+            >
+            <h3>Manejo del agua para riego</h3>
+            <p>
+                Orientación sobre el aprovechamiento del agua,
+                mejoramiento de las condiciones de riego y uso
+                adecuado del recurso hídrico en la agricultura.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <img
+                src="https://images.openai.com/static-rsc-4/gyfa1BbBcAmQmHsPVHappbhYbJnET-cpotz4KRq-K291NFujP9pGhfnRuYSTfZO2KESU37GOsBN0vKvlNmrpZSdBUXD94yKVIP36BjGDwwlWdsNz7HEsTNNFmxEuDtlCq2RBzDFhCJbB8a4-P8kDNgReI42Jgx1kVQ4pio8Xlro?purpose=inline"
+                alt="Producción agropecuaria"
+            >
+            <h3>Producción agropecuaria</h3>
+            <p>
+                Orientación general en actividades agrícolas,
+                producción pecuaria y acuícola, así como en
+                prácticas relacionadas con el desarrollo del campo.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+   
+<section class="galeria" id="galeria">
+    <h2>Galería agrícola</h2>
+
+    <p>
+        Conoce algunas de las actividades y paisajes
+        relacionados con el desarrollo agrícola y agropecuario.
+    </p>
+
+    <div class="imagenes">
+
+        <div class="foto-galeria">
+            <img
+                src="https://images.unsplash.com/photo-1686065583268-60b1c83b47d3?auto=format&fit=crop&w=900"
+                alt="Campo con cultivos agrícolas"
+            >
+            <h3>Campos de cultivo</h3>
+        </div>
+
+        <div class="foto-galeria">
+            <img
+                src="https://thelandscapecompany.com/wp-content/uploads/2023/10/iStock-918560764.jpg"
+                alt="Plantación de árboles frutales"
+            >
+            <h3>Producción frutícola</h3>
+        </div>
+
+        <div class="foto-galeria">
+            <img
+                src="https://images.unsplash.com/photo-1602674906827-12827053a8a1?auto=format&fit=crop&w=900"
+                alt="Ganado pastando en el campo"
+            >
+            <h3>Producción pecuaria</h3>
+        </div>
+
+    </div>
+</section>
+
+    <section class="contacto" id="contacto">
+        <h2>Contáctanos</h2>
+        <p>Déjanos tu consulta y nos comunicaremos contigo.</p>
+
+        <form id="formulario">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="tel" placeholder="Teléfono">
+            <textarea placeholder="Escribe tu consulta..." required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+        <p id="respuesta"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 AgroAsesor - Todos los derechos reservados.</p>
+        <p>Comprometidos con el desarrollo agrícola 🌱</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
